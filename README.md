@@ -1,46 +1,70 @@
-<h1 align="center">Hi 👋, I'm MD Kamruzzaman </h1>
+<h1 align="center">Hi 👋, I'm MD Kamruzzaman</h1>
+
 <p align="center">
-<a href=""><img src="https://readme-typing-svg.herokuapp.com/?lines=Passionate+Web+Developer;Always%20learning%20new%20things&font=Fira%20Code&center=true&width=440&height=45&color=f75c7e&vCenter=true&size=22"></a>
+  <img src="https://readme-typing-svg.herokuapp.com/?lines=Graphic+Designer;Game+Graphics+%26+UI%2FUX;Always+learning+new+things&font=Fira%20Code&center=true&width=480&height=45&color=f75c7e&vCenter=true&size=22" alt="Typing SVG" />
 </p>
-<h3 align="center">A passionate Front-End Developer from Bangladesh</h3>
 
-<p align="center"> <img src="https://komarev.com/ghpvc/?username=jashimuddin360&label=Profile%20views&color=0e75b6&style=flat" alt="jashim-official75" /> </p>
+<h3 align="center">🎨 Graphic Designer from Dhaka, Bangladesh</h3>
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=jashim-official75" alt="jashimuddin360" /></a> </p>
+<p align="center">
+  <a href="https://www.behance.net/ikamruzzaman"><img src="https://img.shields.io/badge/Behance-1769FF?style=for-the-badge&logo=behance&logoColor=white" alt="Behance" /></a>
+  <a href="https://www.freepik.com/ikamruzzaman"><img src="https://img.shields.io/badge/Freepik-1273EB?style=for-the-badge&logo=freepik&logoColor=white" alt="Freepik" /></a>
+  <a href="mailto:masumkhan.mk722@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
 
-<p align="left"> <a href="https://twitter.com/jashimuddin" target="blank"><img src="https://img.shields.io/twitter/follow/jashimuddin?logo=twitter&style=for-the-badge" alt="jashimuddin" /></a> </p>
- 
+---
 
+## 👨‍🎨 About Me
 
-- 🔭 I’m currently working on Jango Games Web Portal
+I create meaningful designs that communicate ideas clearly. With a keen eye for detail and a strong grasp of design principles, I aim to deliver unique and effective solutions for every project. I believe good design can inspire, inform and engage people.
 
+- 🏢 Currently working as a Graphic Designer at **Reve Food**
+- 🎮 Experienced in **game graphics** and **UI/UX** design
+- 🎓 Studying **B.Sc. in CSE** at South Asia University Bangladesh
+- 🌱 Learning **HTML, CSS and front-end development**
+- 💬 Ask me about **graphic design, game graphics, UI/UX**
 
-- 🌱 I’m currently learning **JS, JQUERY , PHP , LARAVEL**
+---
 
-- 👯 I’m looking to collaborate on [NaptechLabs](https://naptechlabs.co.uk/)
+## 🛠️ Skills & Tools
 
-- 👨‍💻 All of my projects are available at [https://github.com/jashimuddin360](https://github.com/jashim-official75)
-
-- 📝 I regularly write articles on [Facebook](Facebook)
-
-- 💬 Ask me about **Frond-End Developement**
-
-- 📫 How to reach me **masumkhan.mk722@gmail.com**
-
-<h3 align="left">Connect with me:</h3>
 <p align="left">
-<a href="https://codepen.io/jashimuddin360" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codepen.svg" alt="jashimuddin360" height="30" width="40" /></a>
-<a href="https://twitter.com/jashimuddin" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="jashimuddin" height="30" width="40" /></a>
-<a href="https://stackoverflow.com/users/14970771" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/stack-overflow.svg" alt="14970771" height="30" width="40" /></a>
-<a href="https://fb.com/ahmmedshakib" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="ahmmedshakib" height="30" width="40" /></a>
-<a href="https://www.youtube.com/c/https://www.youtube.com/channel/ucwfobzv_hm9kd6ygrtmj4ng" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="https://www.youtube.com/channel/ucwfobzv_hm9kd6ygrtmj4ng" height="30" width="40" /></a>
+  <img src="https://img.shields.io/badge/Photoshop-31A8FF?style=for-the-badge&logo=adobephotoshop&logoColor=white" alt="Photoshop" />
+  <img src="https://img.shields.io/badge/Illustrator-FF9A00?style=for-the-badge&logo=adobeillustrator&logoColor=white" alt="Illustrator" />
+  <img src="https://img.shields.io/badge/After%20Effects-9999FF?style=for-the-badge&logo=adobeaftereffects&logoColor=white" alt="After Effects" />
+  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/Game%20Maker-000000?style=for-the-badge&logo=gamemaker&logoColor=white" alt="GameMaker" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://getbootstrap.com" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cs/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://sass-lang.com" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="sass" width="40" height="40"/> </a> <a href="https://www.sketch.com/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/sketchapp/sketchapp-icon.svg" alt="sketch" width="40" height="40"/> </a> <a href="https://www.adobe.com/products/xd.html" target="_blank"> <img src="https://cdn.worldvectorlogo.com/logos/adobe-xd.svg" alt="xd" width="40" height="40"/> </a> </p>
+---
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=jashim-official75&show_icons=true&locale=en&layout=compact" alt="jashimuddin360" /></p>
+## 🖼️ Portfolio
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=jashim-official75&show_icons=true&locale=en" alt="jashimuddin360" /></p>
+| Project | Link |
+| --- | --- |
+| 🎨 Behance | [behance.net/ikamruzzaman](https://www.behance.net/ikamruzzaman) |
+| 📦 Freepik | [freepik.com/ikamruzzaman](https://www.freepik.com/ikamruzzaman) |
+| 🎮 Graphics for Games | [naptechgames.com](https://naptechgames.com) |
+| 📱 Kids Play UI/UX | [View project](https://rb.gy/sv6dd) |
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=jashim-official75&" alt="jashimuddin360" /></p>
+---
+
+## 💼 Experience
+
+- **Reve Food** — Graphic Designer (Sep 2026 – Present)
+- **BizzCom** — Graphic Designer (Oct 2023 – Aug 2026)
+- **Photoclerks** — Graphic Designer (Sep 2022 – Jul 2023)
+- **Pixilab** — Graphic Designer (May 2022 – Aug 2022)
+- **NapTech Labs Ltd.** — Graphic Designer (Aug 2020 – Apr 2022)
+
+---
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=radical" alt="GitHub stats" />
+</p>
+
+<p align="center"><i>"Good design is not just what it looks like — it's how it works."</i></p>
